@@ -1,7 +1,7 @@
 {
   "bytes": 4078,
   "count_of_rows": 213,
-  "hash": "06ece5f47f981d53bd57cec25542d029",
+  "hash": "ada6d69065c871bfc832dd62d7f40b11",
   "licenses": [
     {
       "id": "odc-pddl",
@@ -104,76 +104,63 @@
   "views": [
     {
       "name": "yield-since-1984",
-      "title": "UK 10-year borrowing costs fell from 12% to 0.25%, then climbed back to about 5%",
       "resourceName": "quarterly",
-      "specType": "plot",
       "spec": {
         "dateFields": [
           "Date"
         ],
         "height": 400,
         "marginLeft": 48,
-        "x": {
-          "label": null
-        },
-        "y": {
-          "grid": true,
-          "label": "Yield (%)",
-          "domain": [
-            0,
-            13
-          ]
-        },
         "marks": [
           {
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false,
             "type": "areaY",
             "x": "Date",
             "y": "Rate",
-            "y1": 0,
-            "fill": "#111827",
-            "fillOpacity": 0.06,
-            "tip": false
+            "y1": 0
           },
           {
+            "stroke": "#111827",
+            "tip": true,
             "type": "line",
             "x": "Date",
-            "y": "Rate",
-            "stroke": "#111827",
-            "tip": true
+            "y": "Rate"
           },
           {
-            "type": "text",
+            "dx": 6,
+            "dy": -4,
+            "fontSize": 11,
             "staticData": [
               {
                 "Date": "1990-06-30",
-                "v": 12.1725,
-                "label": "12% in 1990"
+                "label": "12% in 1990",
+                "v": 12.1725
               }
             ],
-            "x": "Date",
-            "y": "v",
             "text": "label",
-            "fontSize": 11,
             "textAnchor": "start",
-            "dx": 6,
-            "dy": -4
+            "type": "text",
+            "x": "Date",
+            "y": "v"
           },
           {
-            "type": "text",
+            "dx": -8,
+            "dy": 4,
+            "fontSize": 11,
             "staticData": [
               {
                 "Date": "2020-09-30",
-                "v": 0.2501,
-                "label": "0.25% in 2020"
+                "label": "0.25% in 2020",
+                "v": 0.2501
               }
             ],
-            "x": "Date",
-            "y": "v",
             "text": "label",
-            "fontSize": 11,
             "textAnchor": "end",
-            "dx": -8,
-            "dy": 4
+            "type": "text",
+            "x": "Date",
+            "y": "v"
           },
           {
             "type": "text",
@@ -192,8 +179,21 @@
             "dx": -6,
             "dy": -12
           }
-        ]
-      }
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "domain": [
+            0,
+            13
+          ],
+          "grid": true,
+          "label": "Yield (%)"
+        }
+      },
+      "specType": "plot",
+      "title": "UK 10-year borrowing costs fell from 12% to 0.25%, then climbed back to about 5%"
     }
   ]
 }
