@@ -49,23 +49,9 @@ python scripts/bond_uk_flow.py
 
 ## License
 
-The [Bank of England Terms of Use][tou] appear only to allow non-commercial
-use:
+The Bank of England makes this data available under the UK [Open Government Licence][ogl], which allows commercial and non-commercial reuse if you credit the source. Its [terms][tou] say: "Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse" (checked 26 December 2026; the Bank's older terms, quoted here until then, did not permit commercial use).
 
-> Statistical Interactive Database (IADB) Terms and Conditions
->
-> The content of the database is for general information only, and is provided
-> to users free of charge. Commercial use for financial gain is not permitted
-> without the express permission of the Bank of England.  The Bank of England
-> reserves the right to terminate or restrict user access if it determines that
-> a user is acting in a manner contrary to the interests of other users of the
-> database e.g. excessive usage. [retrieved 2013-04-07]
+[tou]: https://www.bankofengland.co.uk/legal
+[ogl]: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 
-[tou]: http://www.bankofengland.co.uk/pages/disclaimer.aspx#Statistics
-
-However, the amounts of data provided in this dataset is so minimal as likely to fall
-below any threshold for Database Rights.
-
-As such the maintainers feel warranted in putting the dataset out under the
-Public Domain Dedication and License but that they can, obviously, only license
-(or dedicate) material they control (or in which there are no rights).
+The maintainers put their own work on this dataset under the Public Domain Dedication and License. That covers only material they control: credit the Bank of England when you reuse the figures.
