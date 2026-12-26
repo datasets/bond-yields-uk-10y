@@ -4,9 +4,15 @@
   "hash": "e2735431c5d806eec573ce43ceed37d7",
   "licenses": [
     {
+      "name": "OGL-UK-3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "title": "Open Government Licence v3.0 (the Bank of England's data)"
+    },
+    {
       "id": "odc-pddl",
       "name": "public_domain_dedication_and_license",
-      "path": "http://opendatacommons.org/licenses/pddl/"
+      "path": "http://opendatacommons.org/licenses/pddl/",
+      "title": "Public Domain Dedication and License (the maintainers' own work on the dataset)"
     }
   ],
   "name": "bond-yields-uk-10y",

@@ -88,10 +88,16 @@ bond_uk = Flow(
         ],
         licenses=[
             {
+                "name": "OGL-UK-3.0",
+                "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "title": "Open Government Licence v3.0 (the Bank of England's data)",
+            },
+            {
                 "id": "odc-pddl",
                 "path": "http://opendatacommons.org/licenses/pddl/",
                 "name": "public_domain_dedication_and_license",
-            }
+                "title": "Public Domain Dedication and License (the maintainers' own work on the dataset)",
+            },
         ],
         views=VIEWS,
         readme=readme(),

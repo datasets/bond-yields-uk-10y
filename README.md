@@ -47,7 +47,7 @@ pip install -r scripts/requirements.txt
 python scripts/bond_uk_flow.py
 ```
 
-## License
+## Source and licence
 
 The Bank of England makes this data available under the UK [Open Government Licence][ogl], which allows commercial and non-commercial reuse if you credit the source. Its [terms][tou] say: "Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse" (checked 26 December 2026; the Bank's older terms, quoted here until then, did not permit commercial use without its permission).
 
