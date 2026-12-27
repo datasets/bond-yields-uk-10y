@@ -46,9 +46,10 @@ def finish(dp_path="datapackage.json", data_path="data/quarterly.csv"):
     last = rows[-1]
     now = say_pct(float(last["Rate"]))
     year = last["Date"][:4]
+    times = round(float(last["Rate"]) / 0.25)
     desc = (
-        "The yield on 10-year UK government bonds fell from 12% in 1990 to a low of "
-        f"0.25% in 2020, and has since climbed back to {now}. The data gives quarterly "
+        f"In {year} the UK government paid {times} times as much to borrow for ten years "
+        f"as it did in 2020: {now} against 0.25%. In 1990 it paid 12%. The data gives quarterly "
         "and yearly average 10-year yields since 1984, from the Bank of England."
     )
     dp = json.load(open(dp_path))
