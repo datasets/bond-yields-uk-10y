@@ -1,7 +1,7 @@
 {
   "bytes": 4078,
   "count_of_rows": 213,
-  "hash": "6b9d86f498131362b9b22d5f6a0d2541",
+  "hash": "0955f17063f932c16518599ef8fe5999",
   "licenses": [
     {
       "name": "OGL-UK-3.0",
@@ -106,7 +106,7 @@
     }
   ],
   "title": "UK 10-year government bond yields since 1984",
-  "description": "The yield on 10-year UK government bonds fell from 12% in 1990 to a low of 0.25% in 2020, averaged over a quarter, and has since climbed back to about 5%. The data gives quarterly and yearly average 10-year yields since 1984, from the Bank of England.",
+  "description": "The yield on 10-year UK government bonds fell from 12% in 1990 to a low of 0.25% in 2020, and has since climbed back to about 5%. The data gives quarterly and yearly average 10-year yields since 1984, from the Bank of England.",
   "views": [
     {
       "name": "yield-since-1984",
