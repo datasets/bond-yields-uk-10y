@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/bond-yields-uk-10y"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The yield on 10-year UK government bonds, the standard measure of long-term interest rates, fell from 12% in 1990 to a low of 0.25% in 2020, and has since climbed back to about 5%.
+The yield on 10-year UK government bonds, the standard measure of long-term interest rates, fell from 12% in 1990 to a low of 0.25% in 2020, averaged over a quarter, and has since climbed back to about 5%.
 
 The data is a direct extract from the Bank of [England IUAAMNPY
 series: "Annual average yield from British Government Securities, 10 year
